@@ -154,6 +154,7 @@ Astro + headless WordPress, fully static.
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-fernando-ortiz-arenas-0ab660256)
 [![Email](https://img.shields.io/badge/diegoortizare@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diegoortizare@gmail.com)
 
 </div>
