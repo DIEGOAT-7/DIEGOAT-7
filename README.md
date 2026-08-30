@@ -16,21 +16,21 @@
 ---
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif','fontSize':'13px','lineColor':'#3f4756'}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif','fontSize':'12px','lineColor':'#3f4756'},'flowchart':{'nodeSpacing':18,'rankSpacing':26,'padding':8}}}%%
 flowchart TB
-    ME("<b>Diego Ortiz</b><br/><i>AI Software Engineer · FDE</i>")
+    ME("<b>Diego Ortiz</b><br/>AI Software Engineer · FDE")
 
-    subgraph PROD ["&nbsp;&nbsp;PRODUCTION&nbsp;&nbsp;"]
+    subgraph PROD ["PRODUCTION"]
     direction LR
-        CRM("<b>CRM_ai</b><br/>multi-brand CRM<br/><i>100% local AI</i>")
-        WEB("<b>Client web</b><br/>Astro · headless WP<br/><i>2 sites live</i>")
-        AGT("<b>Agents Lab</b><br/>multi-agent system<br/><i>private</i>")
+        CRM("<b>CRM_ai</b><br/>100% local AI")
+        WEB("<b>Client web</b><br/>Astro · headless WP")
+        AGT("<b>Agents Lab</b><br/>private")
     end
 
-    subgraph LABS ["&nbsp;&nbsp;LABS&nbsp;&nbsp;"]
+    subgraph LABS ["LABS"]
     direction LR
-        ONT("<b>palantir_lab</b><br/>ontology · graphs<br/><i>GraphRAG</i>")
-        SYS("<b>anduril_lab</b><br/>Rust · autonomy<br/><i>edge AI</i>")
+        ONT("<b>palantir_lab</b><br/>ontology · graphs")
+        SYS("<b>anduril_lab</b><br/>Rust · autonomy")
         DAT("<b>data engineering</b><br/>pipelines · SQL")
     end
 
@@ -93,9 +93,9 @@ Astro + headless WordPress, fully static.
 |---|---|
 | **Local models** | ![e5](https://img.shields.io/badge/multilingual--e5-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![robertuito](https://img.shields.io/badge/robertuito-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![bert](https://img.shields.io/badge/bert--spanish--NER-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![minilm](https://img.shields.io/badge/all--MiniLM--L6--v2-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![qwen](https://img.shields.io/badge/Qwen2.5-000000?style=flat-square&logo=ollama&logoColor=white) |
 | **Inference & retrieval** | ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![sbert](https://img.shields.io/badge/sentence--transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch_CPU-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Chroma](https://img.shields.io/badge/ChromaDB-6E44FF?style=flat-square) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white) |
-| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
-| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| **Infra & Data** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) |
+| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic_v2-E92063?style=flat-square&logo=pydantic&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white) ![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js_14-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black) ![WordPress](https://img.shields.io/badge/WordPress_headless-21759B?style=flat-square&logo=wordpress&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) |
+| **Data & Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white) ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 
 ---
 
