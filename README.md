@@ -58,7 +58,7 @@ flowchart TB
 
 ### Software
 
-#### 1 · CRM_ai — multi-brand CRM with a fully local AI layer
+### **1 · CRM_ai — multi-brand CRM with a fully local AI layer**
 
 Multi-brand CRM, in production. **Zero external inference**: client data never
 leaves the server. RAG plus extractive generation — it composes answers from retrieved
@@ -79,7 +79,7 @@ All four on CPU, **1.98 GB RSS measured under load**. Spanish-first models on pu
 
 ---
 
-#### 2 · E-invoicing + AP automation — Colombian electronic invoicing, end to end
+### **2 · E-invoicing + AP automation — Colombian electronic invoicing, end to end**
 
 Built and maintained for the accounting consultancy I work at, which keeps the books for
 multiple companies. It replaced the third-party e-invoicing service they were paying per
