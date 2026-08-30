@@ -21,16 +21,10 @@
 flowchart TB
     ME("<b>Diego Ortiz</b>")
 
-    subgraph PROD ["PRODUCTION"]
+    subgraph PROD ["PRODUCTION · SOFTWARE"]
     direction LR
-        subgraph SW ["Software"]
-        direction LR
-            CRM("CRM_ai")
-            BILL("E-invoicing + AP")
-        end
-        subgraph WWW ["Web"]
-            WEB("2 client sites")
-        end
+        CRM("<b>CRM_ai</b><br/>multi-brand CRM · 100% local AI<br/>4 models on CPU · RAG + extractive")
+        BILL("<b>E-invoicing + AP</b><br/>Colombian DIAN invoicing, end to end<br/>Rust withholding engine · LLM escalates")
     end
 
     AGT("Agents Lab")
@@ -51,12 +45,10 @@ flowchart TB
     classDef lab  fill:#1a1f2b,stroke:#60a5fa,stroke-width:1px,color:#e4ebf5
     classDef wip  fill:#221e2e,stroke:#a78bfa,stroke-width:1px,color:#ece9f5
     class ME root
-    class CRM,BILL,WEB prod
+    class CRM,BILL prod
     class AGT wip
     class ONT,SYS,DAT lab
     style PROD fill:#12161f,stroke:#2b3444,stroke-width:1px,color:#4ade80
-    style SW fill:#151b18,stroke:#25402f,stroke-width:1px,color:#7fd4a3
-    style WWW fill:#151b18,stroke:#25402f,stroke-width:1px,color:#7fd4a3
     style LABS fill:#12161f,stroke:#2b3444,stroke-width:1px,color:#60a5fa
 ```
 
