@@ -6,6 +6,7 @@
 
 **I build production systems that run their own AI — locally.**
 
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -16,29 +17,29 @@
 ---
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif','fontSize':'12px','lineColor':'#3f4756'},'flowchart':{'nodeSpacing':18,'rankSpacing':26,'padding':8}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif','fontSize':'11px','lineColor':'#3f4756'},'flowchart':{'nodeSpacing':10,'rankSpacing':16,'padding':4}}}%%
 flowchart TB
-    ME("<b>Diego Ortiz</b><br/>AI Software Engineer · FDE")
+    ME("<b>Diego Ortiz</b>")
 
     subgraph PROD ["PRODUCTION"]
     direction LR
         subgraph SW ["Software"]
         direction LR
-            CRM("<b>CRM_ai</b><br/>100% local AI")
-            BILL("<b>E-invoicing + AP</b><br/>Rust core · agents")
+            CRM("CRM_ai")
+            BILL("E-invoicing + AP")
         end
         subgraph WWW ["Web"]
-            WEB("<b>2 client sites</b><br/>Astro · headless WP")
+            WEB("2 client sites")
         end
     end
 
-    AGT("<b>Agents Lab</b><br/>private · in progress")
+    AGT("Agents Lab")
 
     subgraph LABS ["LABS"]
     direction LR
-        ONT("<b>palantir_lab</b><br/>ontology · graphs")
-        SYS("<b>anduril_lab</b><br/>Rust · autonomy")
-        DAT("<b>data engineering</b><br/>pipelines · SQL")
+        ONT("palantir_lab")
+        SYS("anduril_lab")
+        DAT("data engineering")
     end
 
     ME --> PROD
@@ -65,7 +66,9 @@ flowchart TB
 
 ### Software
 
-**CRM_ai** — Multi-brand CRM, in production. **Zero external inference**: client data never
+#### 1 · CRM_ai — multi-brand CRM with a fully local AI layer
+
+Multi-brand CRM, in production. **Zero external inference**: client data never
 leaves the server. RAG plus extractive generation — it composes answers from retrieved
 passages instead of inventing them.
 `FastAPI` · `Next.js 14` · `PostgreSQL 16` · `ChromaDB`
@@ -82,14 +85,16 @@ All four on CPU, **1.98 GB RSS measured under load**. Spanish-first models on pu
 `robertuito` is trained on Spanish social text, not translated reviews.
 *Private — client data.*
 
-<br />
+---
 
-**E-invoicing + AP automation** — Built and maintained for the accounting consultancy I work
-at, which keeps the books for multiple companies. It replaced the third-party e-invoicing
-service they were paying per document. An invoice arrives by email → deterministic UBL 2.1 /
-DIAN QR parsing → chart-of-accounts classification → **withholding engine in Rust**
-(retefuente, ReteIVA, ReteICA) → posting into their ERP → legal RADIAN acknowledgement →
-reconciliation across DIAN, ERP and bank.
+#### 2 · E-invoicing + AP automation — Colombian electronic invoicing, end to end
+
+Built and maintained for the accounting consultancy I work at, which keeps the books for
+multiple companies. It replaced the third-party e-invoicing service they were paying per
+document. An invoice arrives by email → deterministic UBL 2.1 / DIAN QR parsing →
+chart-of-accounts classification → **withholding engine in Rust** (retefuente, ReteIVA,
+ReteICA) → posting into their ERP → legal RADIAN acknowledgement → reconciliation across
+DIAN, ERP and bank.
 
 `Rust` · `Python` · `FastAPI` · `PostgreSQL` · `Redis` · `Celery` · `NATS JetStream` · `LangGraph` · `React`
 
@@ -107,15 +112,22 @@ Rust.
 
 | Model | Task | Where |
 |---|---|---|
-| ![qwen7](https://img.shields.io/badge/Qwen2.5--7B-000000?style=flat-square&logo=ollama&logoColor=white) | Escalation tier — unstructured expenses, cases the state machine won't close | Local |
+| ![qwen7](https://img.shields.io/badge/Qwen2.5--7B-615CED?style=flat-square&logo=ollama&logoColor=white) | Escalation tier — unstructured expenses and cases the state machine won't close | Local · Ollama |
+| ![layoutlm](https://img.shields.io/badge/LayoutLMv3-FFD21E?style=flat-square&logo=huggingface&logoColor=black) | Document layout understanding — PDF invoices that arrive with no UBL XML | Local · CPU |
+| ![finbert](https://img.shields.io/badge/FinBERT-FFD21E?style=flat-square&logo=huggingface&logoColor=black) | Chart-of-accounts classification, fine-tuned on the firm's own ledger | Local · CPU |
+| ![minilm](https://img.shields.io/badge/MiniLM_embeddings-FFD21E?style=flat-square&logo=huggingface&logoColor=black) | Vendor and account similarity over pgvector | Local · CPU |
 | ![claude](https://img.shields.io/badge/Claude_Sonnet-D97757?style=flat-square&logo=claude&logoColor=white) | Ambiguous chart-of-accounts calls, assistant chat, daily analytics briefing | API — narrow paths |
 
+Orchestrated with **LangGraph** as a state graph over four agents: perception, operator,
+specialist and assistant.
 *Private — client system.*
 
-<br />
+---
 
-**Agents Lab** — Multi-agent system organized as company departments. It grew out of the
-invoicing system above, which became its first department. Private, in progress.
+#### Agents Lab
+
+Multi-agent system organized as company departments. It grew out of the invoicing system
+above, which became its first department. Private, in progress.
 
 ### Web
 
